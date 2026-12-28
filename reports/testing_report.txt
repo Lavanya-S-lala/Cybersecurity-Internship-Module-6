@@ -1,0 +1,35 @@
+CYBERSECURITY LOG ANALYZER
+SECURITY TESTING REPORT
+
+1. Project Name:
+Cybersecurity Log Analyzer and Threat Detection Dashboard
+
+2. Objective:
+To analyze system logs and identify suspicious login activities.
+
+3. Testing Performed:
+
+Test 1: Failed Login Detection
+Result: Successfully detected failed login attempts.
+
+Test 2: Successful Login Detection
+Result: Successfully identified successful logins.
+
+Test 3: Suspicious IP Detection
+Result: Identified IP addresses with repeated failed logins.
+
+Test 4: Threat Classification
+Result: Successfully classified LOW, MEDIUM and HIGH threats.
+
+Test 5: CSV Report Generation
+Result: Security report generated successfully.
+
+Test 6: Dashboard Visualization
+Result: Displayed IP analysis, login statistics and security alerts.
+
+4. Conclusion:
+The application successfully analyzes sample security logs
+and identifies suspicious login activities.
+
+5. Tools Used:
+Python, Streamlit, Pandas, Ubuntu Linux
