@@ -1,3 +1,4 @@
+ HEAD
 # Cybersecurity Log Analyzer & Threat Detection Dashboard
 
 ## Project Overview
@@ -50,3 +51,6 @@ This project uses sample log data for educational and demonstration purposes. It
 
 ## Author
 Lavanya S
+
+# Cybersecurity-Internship-Module-6
+Cybersecurity Log Analyzer and Threat Detection Dashboard94a52b99f39f80f6f8c1f57c4386f1aafced5ff5
